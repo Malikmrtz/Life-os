@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>LIFE OS</title>
+    <meta name="description" content="LIFE OS - your personal command center for tasks, habits, goals, calendar and notes." />
+    <meta name="theme-color" content="#111816" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="LIFE OS" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <style>
+      /* Shown for the split second before the app mounts, so there is never a white flash. */
+      html, body { background: #111816; margin: 0; }
+      #boot { position: fixed; inset: 0; display: grid; place-items: center; color: #9AA79E; font: 500 13px system-ui, sans-serif; letter-spacing: .02em; }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div id="boot">LIFE OS</div></div>
+    <noscript>LIFE OS needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
